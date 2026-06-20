@@ -1,47 +1,34 @@
 ---
 title: "Quickstart"
-description: "Begin with a guide on the fastest path to a successful outcome"
+description: "Start monitoring a position in under a minute"
 ---
 
-Describe how someone begins using your product. What is the first thing they need to do? Are there any prerequisites?
-
-A quickstart should take someone from zero to using your product. They'll get a quick win and a sense of what they can accomplish.
-
-## Prerequisites
-
-Before you begin, you must have:
-
-- Requirement one (for example, Node.js 18+, a free account, an API key)
-- Requirement two (for example, a compatible device, a compatible browser, a compatible operating system)
-
-## Get started
+## Monitor a position
 
 <Steps>
-  <Step title="Install">
-    Describe how to install your product or sign up.
-
-    ```bash
-    npm install your-package
-    ```
+  <Step title="Open the dashboard">
+    Go to [app.sonaragent.xyz](https://app.sonaragent.xyz).
   </Step>
-  <Step title="Configure">
-    Describe any setup or configuration needed before first use.
-
-    ```bash
-    your-cli init
-    ```
+  <Step title="Enter a Stacks address">
+    Paste any Stacks wallet address (starts with `SP`). No connection, no signing — Sonar only reads public on-chain state.
   </Step>
-  <Step title="Run it">
-    Show the first thing a user does to see it working.
-
-    ```bash
-    your-cli start
-    ```
+  <Step title="Read your health factor">
+    Sonar reads the wallet's Zest position live from mainnet and shows the health factor, collateral, debt, and liquidation price.
   </Step>
 </Steps>
 
-<Tip>
-  Give people a way to get help. This could be a link to a support page, a chat with a customer support agent, or a forum for your product.
+## What you'll see
 
-  Example: Need help? Reach out to us at [support@yourcompany.com](mailto:support@yourcompany.com).
-</Tip>
+- **Health factor** — your distance from liquidation. Below `1.0` means liquidatable.
+- **Collateral** — your supplied sBTC (and other assets), valued at the live oracle price.
+- **Liquidation price** — the sBTC price at which your health factor hits `1.0`.
+
+<Card title="How the health factor is computed" icon="calculator" href="/health-factor">
+  See the exact formula Sonar uses.
+</Card>
+
+## Alerts
+
+<Info>Alert delivery via Telegram is in active development (Milestone 1).</Info>
+
+Connect a Telegram handle and set a threshold (e.g. alert when HF &lt; 1.3). Sonar watches continuously and messages you the moment your position crosses it — with the cause and a suggested fix.
