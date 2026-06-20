@@ -7,36 +7,57 @@
     "light": "#FF7A33",
     "dark": "#E54F00"
   },
-  "favicon": "/favicon.svg",
+  "favicon": "/favicon.png",
   "navigation": {
     "pages": [
       {
         "group": "Getting Started",
-        "pages": ["index", "quickstart"]
+        "pages": [
+          "index",
+          "quickstart"
+        ]
       },
       {
         "group": "Core Concepts",
-        "pages": ["health-factor", "architecture"]
+        "pages": [
+          "health-factor",
+          "architecture"
+        ]
       },
       {
         "group": "Integration",
-        "pages": ["mainnet-validation", "api-reference", "protocols"]
+        "pages": [
+          "mainnet-validation",
+          "api-reference",
+          "protocols"
+        ]
       }
     ],
     "global": {
       "anchors": [
-        { "anchor": "Launch App", "href": "https://app.sonaragent.xyz", "icon": "gauge-high" },
-        { "anchor": "GitHub", "href": "https://github.com/zkzora/Sonar", "icon": "github" }
+        {
+          "anchor": "Launch App",
+          "href": "https://app.sonaragent.xyz",
+          "icon": "gauge-high"
+        },
+        {
+          "anchor": "GitHub",
+          "href": "https://github.com/zkzora/Sonar",
+          "icon": "github"
+        }
       ]
     }
   },
   "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "light": "/logo/sonar.png",
+    "dark": "/logo/sonar.png"
   },
   "navbar": {
     "links": [
-      { "label": "X / Twitter", "href": "https://x.com/sonaragent_" }
+      {
+        "label": "X / Twitter",
+        "href": "https://x.com/sonaragent_"
+      }
     ],
     "primary": {
       "type": "button",
@@ -45,7 +66,12 @@
     }
   },
   "contextual": {
-    "options": ["copy", "view", "chatgpt", "claude"]
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "claude"
+    ]
   },
   "footer": {
     "socials": {
